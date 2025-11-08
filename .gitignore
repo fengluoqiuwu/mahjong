@@ -1,0 +1,7 @@
+*.venv
+*.idea
+*build
+*.egg-info
+*.zip
+*engine_wrapper.c
+*.pyd
